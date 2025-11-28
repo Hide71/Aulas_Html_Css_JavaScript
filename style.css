@@ -1,6 +1,7 @@
 
 body{
 	background: #f9e933;
+	font-size: 100%;
 }
 header, main, footer{
 	min-width: 855px;
@@ -17,6 +18,7 @@ header{
 h1{
 	float: left;
 	width: 570px;
+	font-size: xx-large;
 }
 header nav{
 	float: right;
@@ -41,5 +43,12 @@ footer .left{
 footer .sitemap{
 	float: right;
 	width: 285;
+}
+h1, h2, h3, h4{
+	font-family: "Science Gothic", sans-serif;
+}
+p, ul{
+	font-family: "Ubuntu",serif;
+	font-size: larger;
 }
 
